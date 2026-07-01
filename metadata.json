@@ -1,0 +1,6 @@
+{
+  "name": "Custom Proposal & Wishes Website Builder",
+  "description": "An elegant, highly aesthetic platform to order custom Valentine's, proposal, birthday, and anniversary wish websites, featuring secure order collection, interactive demos, and a comprehensive admin management panel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

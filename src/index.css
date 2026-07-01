@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Editorial Aesthetic Palette */
+  --color-editorial-cream: #FAF9F6;
+  --color-editorial-dark: #1C1C1C;
+  --color-editorial-gray: #EBE9E4;
+  --color-editorial-gray-dark: #D6D3CD;
+  --color-editorial-border: rgba(28, 28, 28, 0.1);
+}
+
+body {
+  background-color: #FAF9F6;
+  color: #1C1C1C;
+}
+
+/* Custom background animations and styles */
+.gradient-bg {
+  background: #FAF9F6;
+}
+
+.dark-gradient-bg {
+  background: #1C1C1C;
+}
+
+.glow-hover {
+  transition: all 0.3s ease;
+}
+.glow-hover:hover {
+  box-shadow: 0 0 20px rgba(28, 28, 28, 0.1);
+  transform: translateY(-2px);
+}
+
+/* Custom glassmorphism classes styled for editorial look */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(28, 28, 28, 0.1);
+}
+
+.glass-panel-dark {
+  background: rgba(28, 28, 28, 0.95);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(156, 163, 175, 0.3);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(156, 163, 175, 0.5);
+}
